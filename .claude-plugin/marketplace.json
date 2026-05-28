@@ -1,0 +1,39 @@
+{
+  "name": "llm-wiki-zh",
+  "owner": {
+    "name": "andyzhou"
+  },
+  "metadata": {
+    "description": "Wiki knowledge management plugin - Ingest, Query, and Lint workflows"
+  },
+  "plugins": [
+    {
+      "name": "llm-wiki-zh",
+      "repository": "https://github.com/andyzhou1982/llm-wiki-zh",
+      "source": {
+        "source": "github",
+        "repo": "andyzhou1982/llm-wiki-zh",
+        "ref": "main"
+      },
+      "description": "Wiki knowledge management plugin - supports Ingest, Query, and Lint workflows for building a compounding knowledge layer from raw materials.",
+      "author": {
+        "name": "andyzhou"
+      },
+      "keywords": [
+        "wiki",
+        "knowledge-management",
+        "ingest",
+        "query",
+        "lint"
+      ],
+      "category": "workflow",
+      "tags": [
+        "wiki",
+        "knowledge-management",
+        "ingest",
+        "query",
+        "lint"
+      ]
+    }
+  ]
+}

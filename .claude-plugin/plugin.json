@@ -1,0 +1,9 @@
+{
+  "name": "llm-wiki-zh",
+  "version": "0.1.0",
+  "description": "Wiki knowledge management plugin - supports Ingest, Query, and Lint workflows for building a compounding knowledge layer from raw materials.",
+  "author": {
+    "name": "andyzhou"
+  },
+  "keywords": ["wiki", "knowledge-management", "ingest", "query", "lint"]
+}
